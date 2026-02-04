@@ -3,16 +3,30 @@
   "version": "1.0.0",
   "main": "index.ts",
   "scripts": {
-    "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web"
+    "start": "expo start --dev-client",
+    "dev": "expo start --dev-client",
+    "dev:go": "expo start",
+    "prebuild:ios": "expo prebuild --clean --platform ios --no-install",
+    "ios:setup": "npm run prebuild:ios && npm run pods",
+    "ios:sim": "expo run:ios",
+    "ios:device": "expo run:ios --device",
+    "pods": "cd ios && pod install",
+    "android": "expo run:android",
+    "web": "expo start --web",
+    "ios": "expo run:ios"
   },
   "dependencies": {
     "expo": "~54.0.33",
+    "expo-camera": "~17.0.10",
+    "expo-dev-client": "~6.0.20",
+    "expo-file-system": "~19.0.21",
     "expo-status-bar": "~3.0.9",
+    "@react-native-async-storage/async-storage": "2.1.2",
+    "@react-native-masked-view/masked-view": "0.3.2",
     "react": "19.1.0",
-    "react-native": "0.81.5"
+    "react-native": "0.81.5",
+    "react-native-svg": "15.8.0",
+    "sticker-vision": "file:modules/sticker-vision"
   },
   "devDependencies": {
     "@types/react": "~19.1.0",

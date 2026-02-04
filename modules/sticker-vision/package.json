@@ -1,0 +1,19 @@
+{
+  "name": "sticker-vision",
+  "version": "0.1.0",
+  "description": "StickerTap Vision-based subject masking and sticker rendering (iOS).",
+  "main": "index.js",
+  "private": true,
+  "keywords": [
+    "expo",
+    "expo-module",
+    "vision",
+    "stickers"
+  ],
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}
+
